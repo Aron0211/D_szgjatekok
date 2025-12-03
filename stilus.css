@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    text-align: justify;
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+    background-image: url(kepek/black.png);
+    background-size: cover;
+}
+img{
+    max-width: 100%;
+}
+
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+        "h h h"
+        "n n n"
+        "s s as"
+        "f f f";
+}
+
+header{
+    grid-area: h;
+
+}
+
+nav{
+    grid-area: n;
+    text-align: justify;
+    padding: 10px;
+    background-color: rgb(61, 60, 60);
+}
+
+nav a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: rgb(61, 60, 60);
+    color: white;
+    margin: 5px;
+    border-right: 2px solid white;
+    transition: all 0.5s ease;
+}
+
+nav a:hover{
+    padding: 10px;
+    color: white;
+    background-color: orange;
+    margin: 5px;
+    border-right: 2px solid white;
+
+}
+
+section{
+    grid-area: s;
+    background-color: rgb(160, 149, 149);
+    padding: 20px;
+}
+
+aside{
+    grid-area: as;
+}
+
+footer{
+    grid-area: f;
+    background-color: orange;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    
+
+    body {
+        width: 95%; 
+    }
+
+
+    main {
+        grid-template-columns: 1fr; 
+        grid-template-areas: 
+            "h"
+            "n"
+            "s" 
+            "as" 
+            "f";  
+    }
+
+
+    nav a {
+        display: block; 
+        margin: 10px auto; 
+        border-right: none; 
+    }
+}
